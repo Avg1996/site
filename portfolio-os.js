@@ -314,6 +314,28 @@
   // ventanas en blanco en navegadores que bloquean PDFs embebidos. La vista PDF
   // nativa sigue disponible bajo demanda.
   const cvWindow=document.getElementById('window-cv');
+  if(cvWindow && activeLanguage!=='es'){
+    const fileName=`AlejandroCV-${activeLanguage}.pdf`;
+    const pdfPath=`downloads/${fileName}`;
+    const openLink=cvWindow.querySelector('[data-cv-open]');
+    const downloadLink=cvWindow.querySelector('[data-cv-download]');
+    const frame=cvWindow.querySelector('iframe[data-pdf-src]');
+    openLink.href=pdfPath;
+    downloadLink.href=pdfPath;
+    downloadLink.download=fileName;
+    frame.dataset.pdfSrc=`${pdfPath}#view=FitH&toolbar=1&navpanes=0`;
+    frame.title=fileName;
+    cvWindow.dataset.title=fileName;
+    const title=cvWindow.querySelector('.window-title span');
+    title.textContent=fileName;
+    title.classList.add('notranslate');
+    cvWindow.querySelectorAll('[data-cv-page]').forEach((button,index)=>{
+      const preview=`downloads/cv-preview/${activeLanguage}/page-${index+1}.webp`;
+      button.dataset.cvPage=preview;
+      button.querySelector('img').src=preview;
+    });
+  }
+
   const pdfModeButtons=[...document.querySelectorAll('[data-pdf-mode]')];
   const pdfPanels=[...document.querySelectorAll('[data-pdf-panel]')];
 
