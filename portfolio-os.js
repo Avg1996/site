@@ -251,8 +251,8 @@
     const match=document.cookie.match(/(?:^|;\s*)googtrans=\/es\/([^;]+)/);
     const cookie=match?decodeURIComponent(match[1]):'';
     const saved=localStorage.getItem('avgLanguage')||'';
-    if(allowed.includes(cookie)) return cookie;
     if(allowed.includes(saved)) return saved;
+    if(allowed.includes(cookie)) return cookie;
     return 'es';
   }
   function updateLanguageUI(lang){
@@ -314,27 +314,40 @@
   // ventanas en blanco en navegadores que bloquean PDFs embebidos. La vista PDF
   // nativa sigue disponible bajo demanda.
   const cvWindow=document.getElementById('window-cv');
-  if(cvWindow && activeLanguage!=='es'){
-    const fileName=`AlejandroCV-${activeLanguage}.pdf`;
-    const pdfPath=`downloads/${fileName}`;
+  const cvLanguage=document.getElementById('cvLanguage');
+
+  function setCvLanguage(lang){
+    if(!cvWindow || !allowed.includes(lang)) return;
+
+    const suffix=lang==='es'?'':`-${lang}`;
+    const fileName=`AlejandroCV${suffix}.pdf`;
+    const revision='v=cv-language-3';
+    const pdfPath=`downloads/${fileName}?${revision}`;
     const openLink=cvWindow.querySelector('[data-cv-open]');
     const downloadLink=cvWindow.querySelector('[data-cv-download]');
     const frame=cvWindow.querySelector('iframe[data-pdf-src]');
+    const title=cvWindow.querySelector('.window-title span');
+    cvLanguage.value=lang;
     openLink.href=pdfPath;
     downloadLink.href=pdfPath;
     downloadLink.download=fileName;
     frame.dataset.pdfSrc=`${pdfPath}#view=FitH&toolbar=1&navpanes=0`;
+    if(frame.hasAttribute('src')) frame.src=frame.dataset.pdfSrc;
     frame.title=fileName;
     cvWindow.dataset.title=fileName;
-    const title=cvWindow.querySelector('.window-title span');
     title.textContent=fileName;
     title.classList.add('notranslate');
+    const localeFolder=lang==='es'?'':`${lang}/`;
     cvWindow.querySelectorAll('[data-cv-page]').forEach((button,index)=>{
-      const preview=`downloads/cv-preview/${activeLanguage}/page-${index+1}.webp`;
+      const preview=`downloads/cv-preview/${localeFolder}page-${index+1}.webp?${revision}`;
       button.dataset.cvPage=preview;
       button.querySelector('img').src=preview;
     });
+    if(cvWindow.classList.contains('is-open')) syncTaskbar();
   }
+
+  setCvLanguage(activeLanguage);
+  cvLanguage.addEventListener('change',()=>setCvLanguage(cvLanguage.value));
 
   const pdfModeButtons=[...document.querySelectorAll('[data-pdf-mode]')];
   const pdfPanels=[...document.querySelectorAll('[data-pdf-panel]')];
