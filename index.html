@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="google-site-verification" content="QkjKm0THFFetBg-m1eyITZpCEjzDno3v3JYXbezaBW8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0c10">
+  <meta name="color-scheme" content="dark">
+  <title>Alejandro Vilchis Gil | Portfolio OS · Desarrollo Web y TI</title>
+  <meta name="description" content="Portafolio interactivo de Alejandro Vilchis Gil, Licenciado en Tecnologías de la Información, Webmaster y Desarrollador Web. Explora experiencia, proyectos, certificaciones y CV en un escritorio digital interactivo.">
+  <meta name="keywords" content="Alejandro Vilchis Gil, portfolio, desarrollador web, webmaster, tecnologías de la información, proyectos web, CV, bases de datos">
+  <meta name="author" content="Alejandro Vilchis Gil">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Alejandro Vilchis Gil | Portfolio OS">
+  <meta property="og:description" content="Un portafolio profesional convertido en escritorio digital interactivo: experiencia, proyectos, certificaciones y CV.">
+  <meta property="og:site_name" content="Alejandro Vilchis Gil Portfolio OS">
+  <meta property="og:image" content="https://alejandrovilchisgil.online/img/logo-avg.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alejandro Vilchis Gil | Portfolio OS">
+  <meta name="twitter:description" content="Explora mi trayectoria, proyectos y habilidades en un portafolio con interfaz de sistema operativo.">
+  <meta name="twitter:image" content="https://alejandrovilchisgil.online/img/logo-avg.png">
+  <link rel="icon" type="image/webp" href="img/logo-avg.webp">
+  <link rel="apple-touch-icon" href="img/logo-avg.png">
+  <link rel="preload" as="image" href="img/optimized/perfil-alejandro-light.webp" fetchpriority="high">
+  <link rel="stylesheet" href="./css/all.min.css">
+  <link rel="stylesheet" href="portfolio-os.css?v=cv-language-3">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Alejandro Vilchis Gil",
+    "image":"https://alejandrovilchisgil.online/img/perfil-alejandro.jpg",
+    "jobTitle":"Licenciado en Tecnologías de la Información",
+    "alumniOf":{"@type":"CollegeOrUniversity","name":"Universidad de Londres"},
+    "knowsAbout":["Desarrollo web","Webmaster","Administración de bases de datos","Aplicaciones web","Diseño web","E-commerce","Servidores"]
+  }
+  </script>
+</head>
+<body class="portfolio-os">
+  <a class="skip-link" href="#desktop">Saltar al escritorio</a>
+
+  <div class="boot-screen" id="bootScreen" aria-live="polite">
+    <div class="boot-brand">
+      <img src="img/logo-avg.webp" width="86" height="86" decoding="async" alt="AVG">
+      <strong>AVG OS</strong>
+      <span>Professional Portfolio</span>
+    </div>
+    <div class="boot-loader" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <button type="button" class="boot-skip" id="bootSkip">Entrar ahora</button>
+  </div>
+
+  <main class="desktop wallpaper-aurora" id="desktop" aria-label="Escritorio del portafolio">
+    <div class="desktop-noise" aria-hidden="true"></div>
+    <div class="desktop-watermark" aria-hidden="true">
+      <span>AVG</span>
+      <small>PORTFOLIO OS</small>
+    </div>
+
+    <nav class="desktop-icons" aria-label="Aplicaciones del escritorio">
+      <button class="desktop-icon" type="button" data-open-app="about" data-label="Sobre mí">
+        <span class="app-icon app-icon-profile"><img src="img/optimized/perfil-alejandro-light.webp" alt=""></span><span>Sobre mí</span>
+      </button>
+      <button class="desktop-icon" type="button" data-open-app="experience" data-label="Experiencia">
+        <span class="app-icon"><i class="fas fa-briefcase"></i></span><span>Experiencia</span>
+      </button>
+      <button class="desktop-icon" type="button" data-open-app="projects" data-label="Proyectos">
+        <span class="app-icon"><i class="fas fa-folder-open"></i></span><span>Proyectos</span>
+      </button>
+      <button class="desktop-icon" type="button" data-open-app="skills" data-label="Habilidades">
+        <span class="app-icon"><i class="fas fa-code"></i></span><span>Habilidades</span>
+      </button>
+      <button class="desktop-icon" type="button" data-open-app="certificates" data-label="Certificaciones">
+        <span class="app-icon"><i class="fas fa-award"></i></span><span>Certificaciones</span>
+      </button>
+      <button class="desktop-icon" type="button" data-open-app="apps" data-label="Apps">
+        <span class="app-icon"><i class="fab fa-google-play"></i></span><span>Apps</span>
+      </button>
+      <button class="desktop-icon" type="button" data-open-app="cv" data-label="Mi CV">
+        <span class="app-icon app-icon-pdf"><i class="fas fa-file-pdf"></i></span><span>Mi CV</span>
+      </button>
+      <button class="desktop-icon" type="button" data-open-app="contact" data-label="Contacto">
+        <span class="app-icon"><i class="fab fa-whatsapp"></i></span><span>Contacto</span>
+      </button>
+    </nav>
+
+    <section class="window-layer" id="windowLayer" aria-label="Ventanas abiertas">
+      <article class="os-window is-open" id="window-about" data-app="about" data-title="Sobre mí" data-icon="fas fa-user" aria-hidden="false" style="--x:9vw;--y:8vh;--w:min(780px,82vw);--h:min(610px,74vh);">
+        <header class="window-titlebar" data-drag-handle>
+          <div class="window-title"><i class="fas fa-user"></i><span>Sobre mí</span></div>
+          <div class="window-controls"><button type="button" data-window-action="minimize" aria-label="Minimizar"><i class="fas fa-minus"></i></button><button type="button" data-window-action="maximize" aria-label="Maximizar"><i class="far fa-square"></i></button><button type="button" class="close" data-window-action="close" aria-label="Cerrar"><i class="fas fa-times"></i></button></div>
+        </header>
+        <div class="window-body about-app">
+          <div class="about-hero">
+            <div class="about-photo"><img src="img/optimized/perfil-alejandro-light.webp" alt="Alejandro Vilchis Gil"></div>
+            <div>
+              <span class="status-pill"><i></i> Disponible para nuevos proyectos</span>
+              <p class="app-eyebrow">Alejandro Vilchis Gil</p>
+              <h1>Tecnología que se convierte en <em>soluciones digitales.</em></h1>
+              <p class="about-role">Webmaster · Desarrollador Web · Tecnologías de la Información</p>
+              <p class="about-copy">Licenciado en Tecnologías de la Información por la Universidad de Londres, con título y cédula profesional, además de un diplomado en Desarrollo de Páginas Web. Mi experiencia combina desarrollo, administración web, bases de datos, soporte y operación de proyectos digitales.</p>
+              <div class="app-actions"><button class="os-button primary" type="button" data-open-app="projects"><i class="fas fa-folder-open"></i> Ver proyectos</button><button class="os-button" type="button" data-open-app="cv"><i class="fas fa-file-alt"></i> Consultar CV</button></div>
+            </div>
+          </div>
+          <div class="metric-strip"><div><strong>2018</strong><span>Licenciatura TI</span></div><div><strong>2019</strong><span>Diplomado web</span></div><div><strong>2022+</strong><span>Certificaciones</span></div><div><strong>2023+</strong><span>Webmaster</span></div></div>
+          <div class="info-cards"><article><i class="fas fa-graduation-cap"></i><span>Formación</span><h3>Licenciatura en TI</h3><p>Universidad de Londres. Título y cédula profesional.</p></article><article><i class="fas fa-laptop-code"></i><span>Especialización</span><h3>Desarrollo Web</h3><p>Diplomado de 180 horas orientado a construcción de experiencias web.</p></article><article><i class="fas fa-certificate"></i><span>Actualización</span><h3>Google + CertiProf</h3><p>Formación continua en publicidad digital, Scrum, Business Intelligence y negocio.</p></article></div>
+        </div>
+        <span class="window-resizer" aria-hidden="true"></span>
+      </article>
+
+      <article class="os-window" id="window-experience" data-app="experience" data-title="Experiencia" data-icon="fas fa-briefcase" aria-hidden="true" style="--x:17vw;--y:11vh;--w:min(860px,80vw);--h:min(650px,76vh);">
+        <header class="window-titlebar" data-drag-handle><div class="window-title"><i class="fas fa-briefcase"></i><span>Experiencia profesional</span></div><div class="window-controls"><button type="button" data-window-action="minimize" aria-label="Minimizar"><i class="fas fa-minus"></i></button><button type="button" data-window-action="maximize" aria-label="Maximizar"><i class="far fa-square"></i></button><button type="button" class="close" data-window-action="close" aria-label="Cerrar"><i class="fas fa-times"></i></button></div></header>
+        <div class="window-toolbar"><span><i class="fas fa-history"></i> Trayectoria</span><button type="button" data-open-app="cv"><i class="fas fa-download"></i> CV completo</button></div>
+        <div class="window-body experience-app">
+          <div class="app-heading"><p class="app-eyebrow">Trayectoria</p><h2>Experiencia</h2><p>Desarrollo, operación web, soporte y administración tecnológica para empresas, medios y proyectos digitales.</p></div>
+          <div class="experience-list">
+            <article class="experience-row current"><time>2023 — Actual</time><div><span class="status-chip">Actual</span><h3>Web Master</h3><h4>Revista Influencer · Ciudadela · Jelly Fish · Greenzen · IN Agency · Trafalgatti · Cárcamo Galerías · Freddy Show Internacional · Family Pass · ITYC</h4><p>Desarrollo y optimización de sitios web, administración de correos empresariales, mantenimiento y soporte del ecosistema digital.</p></div></article>
+            <article class="experience-row"><time>2022</time><div><h3>Desarrollador web Jr.</h3><h4>Nomad Laboratorios</h4><p>Desarrollo web y de aplicaciones, mantenimiento de equipos y administración de servicios digitales.</p></div></article>
+            <article class="experience-row"><time>2021 — 2022</time><div><h3>Desarrollador y programador web</h3><h4>Sr. Bang Bang</h4><p>Desarrollo de sitios y aplicaciones, mantenimiento técnico y administración de herramientas empresariales.</p></div></article>
+            <article class="experience-row"><time>2021</time><div><h3>Analista</h3><h4>Emtech Digital</h4><p>Desarrollo de proyectos web a partir de mockups y gestión de información proveniente de bases de datos.</p></div></article>
+            <article class="experience-row"><time>2019</time><div><h3>Desarrollador web</h3><h4>Venti Digital</h4><p>Soluciones web para empresas dentro de una startup especializada en marketing digital.</p></div></article>
+            <article class="experience-row"><time>2017 — 2018</time><div><h3>Servicio social y prácticas profesionales</h3><h4>Universidad de Londres · Hotel Marriott Reforma · CIHumana · Multiservicios Matus</h4><p>Soporte técnico, redes, desarrollo, programación e importación y configuración de bases de datos.</p></div></article>
+          </div>
+        </div><span class="window-resizer" aria-hidden="true"></span>
+      </article>
+
+      <article class="os-window" id="window-projects" data-app="projects" data-title="Proyectos" data-icon="fas fa-folder-open" aria-hidden="true" style="--x:13vw;--y:7vh;--w:min(1020px,86vw);--h:min(690px,80vh);">
+        <header class="window-titlebar" data-drag-handle><div class="window-title"><i class="fas fa-folder-open"></i><span>Explorador de proyectos</span></div><div class="window-controls"><button type="button" data-window-action="minimize" aria-label="Minimizar"><i class="fas fa-minus"></i></button><button type="button" data-window-action="maximize" aria-label="Maximizar"><i class="far fa-square"></i></button><button type="button" class="close" data-window-action="close" aria-label="Cerrar"><i class="fas fa-times"></i></button></div></header>
+        <div class="explorer-toolbar"><button type="button" class="nav-button" disabled><i class="fas fa-arrow-left"></i></button><button type="button" class="nav-button" disabled><i class="fas fa-arrow-right"></i></button><div class="address-bar"><i class="fas fa-laptop-code"></i><span>Este equipo</span><i class="fas fa-chevron-right"></i><strong>Proyectos</strong></div></div>
+        <div class="window-body explorer-app">
+          <aside class="explorer-sidebar"><button class="active"><i class="fas fa-star"></i> Portafolio</button><button data-project-filter="Media"><i class="fab fa-google-play"></i> Media</button><button data-project-filter="Sitio"><i class="fas fa-globe"></i> Sitios</button><button data-project-filter="all"><i class="fas fa-folder"></i> Todos</button><div class="sidebar-divider"></div><button data-open-app="certificates"><i class="fas fa-award"></i> Certificaciones</button><button data-open-app="cv"><i class="fas fa-file-pdf"></i> CV</button></aside>
+          <div class="explorer-content">
+            <div class="explorer-head"><div><p class="app-eyebrow">Proyectos seleccionados</p><h2>Trabajo digital</h2></div><span id="projectCount">15 elementos</span></div>
+            <div class="project-grid" id="projectGrid">
+              <article class="project-item" data-project="ANTISCROLL LAB Sitio Agencia Creatividad Producción Experiencias">
+                <a href="https://antiscroll-lab.com/" target="_blank" rel="noopener">
+                  <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/cards/antiscroll-lab.webp" loading="lazy" decoding="async" alt="Página de inicio de ANTISCROLL LAB">
+                  <div><span>Sitio · Agencia creativa</span><h3>ANTISCROLL LAB</h3><p>Sitio de una firma creativa que desarrolla contenido, producción y experiencias para marcas.</p></div>
+                </a>
+              </article>
+              <article class="project-item" data-project="Revista Influencer Media Web"><a href="https://revista-influencer.com" target="_blank" rel="noopener"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/cards/proyecto-revista-influencer.webp" loading="lazy" decoding="async" alt="Revista Influencer"><div><span>Media · Web</span><h3>Revista Influencer</h3><p>Plataforma editorial y digital con administración continua de contenido y tecnología.</p></div></a></article>
+              <article class="project-item" data-project="Revista Influencer Laguna Media Web"><a href="https://revista-influencer.com/inf-laguna" target="_blank" rel="noopener"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/cards/laguna.webp" loading="lazy" decoding="async" alt="Revista Influencer Laguna"><div><span>Media · Web</span><h3>Revista Influencer Laguna</h3><p>Plataforma editorial regional con operación y administración digital.</p></div></a></article>
+              <article class="project-item" data-project="Revista Influencer USA Media Web"><a href="https://revista-influencer.com/usa" target="_blank" rel="noopener"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/cards/usa.webp" loading="lazy" decoding="async" alt="Revista Influencer USA"><div><span>Media · Web</span><h3>Revista Influencer USA</h3><p>Edición internacional de la plataforma editorial Revista Influencer.</p></div></a></article>
+              <article class="project-item" data-project="Kent International Academy Educación Web"><a href="https://kentinternationalacademy.org/" target="_blank" rel="noopener"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/cards/proyecto-kent.webp" loading="lazy" decoding="async" alt="Kent International Academy"><div><span>Educación · Web</span><h3>Kent International Academy</h3><p>Sitio institucional orientado a comunicar oferta educativa y navegación clara para familias.</p></div></a></article>
+              <article class="project-item" data-project="Ciudad Plural Noticias Media Web"><a href="https://ciudadpluralnoticias.com/" target="_blank" rel="noopener"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/cards/proyecto-ciudad-plural.webp" loading="lazy" decoding="async" alt="Ciudad Plural Noticias"><div><span>Media · Web</span><h3>Ciudad Plural Noticias</h3><p>Portal informativo con estructura de publicación, categorías y soporte editorial.</p></div></a></article>
+              <article class="project-item" data-project="IN Agency Sitio Agencia"><a href="https://inagency.mx/" target="_blank" rel="noopener"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/cards/inagency.webp" loading="lazy" decoding="async" alt="IN Agency"><div><span>Sitio · Agencia</span><h3>IN Agency</h3><p>Plataforma para agencia de talentos y marketing digital.</p></div></a></article>
+              <article class="project-item" data-project="CAHF Asesores Sitio"><a href="https://www.cahf.com.mx/" target="_blank" rel="noopener"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/cards/cahf.webp" loading="lazy" decoding="async" alt="CAHF Asesores"><div><span>Sitio · Corporativo</span><h3>CAHF Asesores</h3><p>Sitio corporativo para firma de contadores y asesores.</p></div></a></article>
+              <article class="project-item" data-project="Medical Life Sitio Salud"><a href="https://medicallife.com.mx/" target="_blank" rel="noopener"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/cards/medicallife.webp" loading="lazy" decoding="async" alt="Medical Life"><div><span>Sitio · Salud</span><h3>Medical Life</h3><p>Desarrollo y rediseño digital realizado durante 2023–2024.</p></div></a></article>
+              <article class="project-item" data-project="Los perros y el ajo Sitio"><a href="https://www.losperrosyelajo.com/" target="_blank" rel="noopener"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/cards/perros.webp" loading="lazy" decoding="async" alt="Los perros y el ajo"><div><span>Sitio · Web</span><h3>Los perros y el ajo</h3><p>Desarrollo de sitio web y presencia digital.</p></div></a></article>
+              <article class="project-item" data-project="ITYC Marketplace Sitio Ecommerce"><a href="https://itycmarketplace.com/" target="_blank" rel="noopener"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/cards/ityc.webp" loading="lazy" decoding="async" alt="ITYC Marketplace"><div><span>Sitio · Marketplace</span><h3>ITYC Marketplace</h3><p>Desarrollo de plataforma web para catálogo y marketplace.</p></div></a></article>
+              <article class="project-item" data-project="Sr Bang Bang Sitio"><a href="https://srbangbang.com/" target="_blank" rel="noopener"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/cards/bang.webp" loading="lazy" decoding="async" alt="Sr. Bang Bang"><div><span>Sitio · Web</span><h3>Sr. Bang Bang</h3><p>Desarrollo y rediseño de presencia web.</p></div></a></article>
+              <article class="project-item" data-project="Family Pass Sitio PWA Ecommerce"><a href="https://familypass.mx/" target="_blank" rel="noopener"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/cards/family.webp" loading="lazy" decoding="async" alt="Family Pass"><div><span>Sitio · Plataforma</span><h3>Family Pass</h3><p>Desarrollo del ecosistema digital de cupones y directorio.</p></div></a></article>
+              <article class="project-item" data-project="Soy tu salud Sitio Salud"><a href="https://soytusalud.mx/" target="_blank" rel="noopener"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/cards/salud.webp" loading="lazy" decoding="async" alt="Soy tu salud"><div><span>Sitio · Salud</span><h3>Soy tu salud</h3><p>Desarrollo y rediseño de plataforma digital enfocada en salud.</p></div></a></article>
+              <article class="project-item" data-project="Freddy Show Internacional Sitio"><a href="https://freddyshow.com/" target="_blank" rel="noopener"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/cards/freddy.webp" loading="lazy" decoding="async" alt="Freddy Show Internacional"><div><span>Sitio · Entretenimiento</span><h3>Freddy Show Internacional</h3><p>Desarrollo de sitio web para proyecto de entretenimiento.</p></div></a></article>
+            </div>
+          </div>
+        </div><span class="window-resizer" aria-hidden="true"></span>
+      </article>
+
+      <article class="os-window" id="window-skills" data-app="skills" data-title="Habilidades" data-icon="fas fa-code" aria-hidden="true" style="--x:22vw;--y:9vh;--w:min(860px,80vw);--h:min(620px,74vh);">
+        <header class="window-titlebar" data-drag-handle><div class="window-title"><i class="fas fa-code"></i><span>Habilidades y herramientas</span></div><div class="window-controls"><button type="button" data-window-action="minimize" aria-label="Minimizar"><i class="fas fa-minus"></i></button><button type="button" data-window-action="maximize" aria-label="Maximizar"><i class="far fa-square"></i></button><button type="button" class="close" data-window-action="close" aria-label="Cerrar"><i class="fas fa-times"></i></button></div></header>
+        <div class="window-body skills-app"><div class="app-heading"><p class="app-eyebrow">Capacidades</p><h2>Servicios y herramientas</h2><p>Un perfil integral para construir, administrar y mantener experiencias digitales.</p></div>
+          <div class="skills-grid">
+            <article><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/ic2.webp" loading="lazy" decoding="async" alt=""><h3>Desarrollo web</h3><p>Sitios responsivos, mantenimiento y evolución continua.</p></article><article><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/ic3.webp" loading="lazy" decoding="async" alt=""><h3>Diseño web</h3><p>Maquetación enfocada en claridad, marca y usabilidad.</p></article><article><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/ic4.webp" loading="lazy" decoding="async" alt=""><h3>GitHub</h3><p>Control de versiones y organización de proyectos.</p></article><article><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/ic10.webp" loading="lazy" decoding="async" alt=""><h3>Prototipos</h3><p>Conversión de ideas y mockups en interfaces funcionales.</p></article><article><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/ic8.webp" loading="lazy" decoding="async" alt=""><h3>E-commerce</h3><p>Configuración y soporte de experiencias de comercio electrónico.</p></article><article><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/ic7.webp" loading="lazy" decoding="async" alt=""><h3>Aplicaciones</h3><p>Desarrollo y apoyo técnico para soluciones móviles y web.</p></article><article><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/ic12.webp" loading="lazy" decoding="async" alt=""><h3>Correos empresariales</h3><p>Administración y configuración de cuentas corporativas.</p></article><article><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/ic13.webp" loading="lazy" decoding="async" alt=""><h3>FTP y servidores</h3><p>Despliegues, hosting y mantenimiento técnico.</p></article><article><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/ic9.webp" loading="lazy" decoding="async" alt=""><h3>Máquinas virtuales</h3><p>Entornos virtualizados para pruebas y operación.</p></article><article><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/ic11.webp" loading="lazy" decoding="async" alt=""><h3>Adobe</h3><p>Edición y apoyo a producción digital.</p></article><article><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/ic1.webp" loading="lazy" decoding="async" alt=""><h3>Office</h3><p>Productividad, documentación y flujos operativos.</p></article><article><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/ic6.webp" loading="lazy" decoding="async" alt=""><h3>Bases de datos</h3><p>Administración, consumo y organización de información.</p></article>
+          </div>
+        </div><span class="window-resizer" aria-hidden="true"></span>
+      </article>
+
+      <article class="os-window" id="window-certificates" data-app="certificates" data-title="Certificaciones" data-icon="fas fa-award" aria-hidden="true" style="--x:18vw;--y:8vh;--w:min(960px,84vw);--h:min(650px,77vh);">
+        <header class="window-titlebar" data-drag-handle><div class="window-title"><i class="fas fa-award"></i><span>Certificaciones</span></div><div class="window-controls"><button type="button" data-window-action="minimize" aria-label="Minimizar"><i class="fas fa-minus"></i></button><button type="button" data-window-action="maximize" aria-label="Maximizar"><i class="far fa-square"></i></button><button type="button" class="close" data-window-action="close" aria-label="Cerrar"><i class="fas fa-times"></i></button></div></header>
+        <div class="window-body certificates-app"><div class="app-heading"><p class="app-eyebrow">Formación continua</p><h2>Certificaciones</h2><p>Selecciona cualquier certificado para verlo a mayor tamaño.</p></div>
+          <div class="certificate-grid">
+            <button class="certificate-thumb" type="button" data-cert-src="img/optimized/certificates/full/certificado-google-ads-video.webp" data-cert-title="Certificación Google Ads Video"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/certificates/thumbs/certificado-google-ads-video.webp" alt="Certificación Google Ads Video" loading="lazy" decoding="async"><span><i class="fas fa-search-plus"></i> Certificación Google Ads Video</span></button>
+            <button class="certificate-thumb" type="button" data-cert-src="img/optimized/certificates/full/c3.webp" data-cert-title="Certificación profesional"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/certificates/thumbs/c3.webp" alt="Certificación profesional" loading="lazy" decoding="async"><span><i class="fas fa-search-plus"></i> Certificación profesional</span></button>
+            <button class="certificate-thumb" type="button" data-cert-src="img/optimized/certificates/full/Certificado8.webp" data-cert-title="Certificación profesional"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/certificates/thumbs/Certificado8.webp" alt="Certificación profesional" loading="lazy" decoding="async"><span><i class="fas fa-search-plus"></i> Certificación profesional</span></button>
+            <button class="certificate-thumb" type="button" data-cert-src="img/optimized/certificates/full/google4-scaled.webp" data-cert-title="Certificación Google"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/certificates/thumbs/google4-scaled.webp" alt="Certificación Google" loading="lazy" decoding="async"><span><i class="fas fa-search-plus"></i> Certificación Google</span></button>
+            <button class="certificate-thumb" type="button" data-cert-src="img/optimized/certificates/full/google3-scaled.webp" data-cert-title="Certificación Google"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/certificates/thumbs/google3-scaled.webp" alt="Certificación Google" loading="lazy" decoding="async"><span><i class="fas fa-search-plus"></i> Certificación Google</span></button>
+            <button class="certificate-thumb" type="button" data-cert-src="img/optimized/certificates/full/google2-scaled.webp" data-cert-title="Certificación Google"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/certificates/thumbs/google2-scaled.webp" alt="Certificación Google" loading="lazy" decoding="async"><span><i class="fas fa-search-plus"></i> Certificación Google</span></button>
+            <button class="certificate-thumb" type="button" data-cert-src="img/optimized/certificates/full/google1-scaled.webp" data-cert-title="Certificación Google"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/certificates/thumbs/google1-scaled.webp" alt="Certificación Google" loading="lazy" decoding="async"><span><i class="fas fa-search-plus"></i> Certificación Google</span></button>
+            <button class="certificate-thumb" type="button" data-cert-src="img/optimized/certificates/full/c2.webp" data-cert-title="Certificación Google"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/certificates/thumbs/c2.webp" alt="Certificación Google" loading="lazy" decoding="async"><span><i class="fas fa-search-plus"></i> Certificación Google</span></button>
+            <button class="certificate-thumb" type="button" data-cert-src="img/optimized/certificates/full/scrum.webp" data-cert-title="Scrum Foundation"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/certificates/thumbs/scrum.webp" alt="Scrum Foundation" loading="lazy" decoding="async"><span><i class="fas fa-search-plus"></i> Scrum Foundation</span></button>
+            <button class="certificate-thumb" type="button" data-cert-src="img/optimized/certificates/full/goole6.webp" data-cert-title="Certificación Google"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/certificates/thumbs/goole6.webp" alt="Certificación Google" loading="lazy" decoding="async"><span><i class="fas fa-search-plus"></i> Certificación Google</span></button>
+            <button class="certificate-thumb" type="button" data-cert-src="img/optimized/certificates/full/google8-scaled.webp" data-cert-title="Certificación Google"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/certificates/thumbs/google8-scaled.webp" alt="Certificación Google" loading="lazy" decoding="async"><span><i class="fas fa-search-plus"></i> Certificación Google</span></button>
+            <button class="certificate-thumb" type="button" data-cert-src="img/optimized/certificates/full/google5-scaled.webp" data-cert-title="Certificación Google"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" data-src="img/optimized/certificates/thumbs/google5-scaled.webp" alt="Certificación Google" loading="lazy" decoding="async"><span><i class="fas fa-search-plus"></i> Certificación Google</span></button>
+          </div>
+        </div><span class="window-resizer" aria-hidden="true"></span>
+      </article>
+
+      <article class="os-window" id="window-apps" data-app="apps" data-title="Apps" data-icon="fab fa-google-play" aria-hidden="true" style="--x:19vw;--y:10vh;--w:min(920px,82vw);--h:min(650px,76vh);">
+        <header class="window-titlebar" data-drag-handle><div class="window-title"><i class="fab fa-google-play"></i><span>Apps · AVG Web</span></div><div class="window-controls"><button type="button" data-window-action="minimize" aria-label="Minimizar"><i class="fas fa-minus"></i></button><button type="button" data-window-action="maximize" aria-label="Maximizar"><i class="far fa-square"></i></button><button type="button" class="close" data-window-action="close" aria-label="Cerrar"><i class="fas fa-times"></i></button></div></header>
+        <div class="window-body apps-app">
+          <div class="app-heading"><p class="app-eyebrow">AVG Web</p><h2>17 apps para Android</h2></div>
+          <ul class="store-grid">
+            <li><a class="store-card" href="https://play.google.com/store/apps/details?id=com.avilchis.tripplanner" target="_blank" rel="noopener">
+              <i class="fas fa-route" aria-hidden="true"></i>
+              <span><strong>TripPlanner</strong><small>Ver en Google Play</small></span>
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a></li>
+            <li><a class="store-card" href="https://play.google.com/store/apps/details?id=com.tasaviva.app" target="_blank" rel="noopener">
+              <i class="fas fa-chart-line" aria-hidden="true"></i>
+              <span><strong>Tasa Viva</strong><small>Ver en Google Play</small></span>
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a></li>
+            <li><a class="store-card" href="https://play.google.com/store/apps/details?id=com.qrmasterstudio.qrmaster" target="_blank" rel="noopener">
+              <i class="fas fa-qrcode" aria-hidden="true"></i>
+              <span><strong>QR Master</strong><small>Ver en Google Play</small></span>
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a></li>
+            <li><a class="store-card" href="https://play.google.com/store/apps/details?id=com.alejandrovilchis.cvstudio" target="_blank" rel="noopener">
+              <i class="fas fa-file-alt" aria-hidden="true"></i>
+              <span><strong>CV Studio</strong><small>Ver en Google Play</small></span>
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a></li>
+            <li><a class="store-card" href="https://play.google.com/store/apps/details?id=com.lingoloco.app" target="_blank" rel="noopener">
+              <i class="fas fa-language" aria-hidden="true"></i>
+              <span><strong>Lingo Loco</strong><small>Ver en Google Play</small></span>
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a></li>
+            <li><a class="store-card" href="https://play.google.com/store/apps/details?id=mx.wapilot.app" target="_blank" rel="noopener">
+              <i class="fab fa-whatsapp" aria-hidden="true"></i>
+              <span><strong>WaPilot</strong><small>Ver en Google Play</small></span>
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a></li>
+            <li><a class="store-card" href="https://play.google.com/store/apps/details?id=mx.jaquereal.app" target="_blank" rel="noopener">
+              <i class="fas fa-chess" aria-hidden="true"></i>
+              <span><strong>Jaque Real</strong><small>Ver en Google Play</small></span>
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a></li>
+            <li><a class="store-card" href="https://play.google.com/store/apps/details?id=com.avilchis.gastos" target="_blank" rel="noopener">
+              <i class="fas fa-wallet" aria-hidden="true"></i>
+              <span><strong>Gastos Personales</strong><small>Ver en Google Play</small></span>
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a></li>
+            <li><a class="store-card" href="https://play.google.com/store/apps/details?id=com.srbangbang.saludsoytlalpan" target="_blank" rel="noopener">
+              <i class="fas fa-heartbeat" aria-hidden="true"></i>
+              <span><strong>Soy Tu Salud Tlalpan</strong><small>Ver en Google Play</small></span>
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a></li>
+            <li><a class="store-card" href="https://play.google.com/store/apps/details?id=mx.auralis.player" target="_blank" rel="noopener">
+              <i class="fas fa-music" aria-hidden="true"></i>
+              <span><strong>Auralis · Tu música, tu color</strong><small>Ver en Google Play</small></span>
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a></li>
+            <li><a class="store-card" href="https://play.google.com/store/apps/details?id=mx.kinema.player" target="_blank" rel="noopener">
+              <i class="fas fa-film" aria-hidden="true"></i>
+              <span><strong>Kinema · Cine en movimiento</strong><small>Ver en Google Play</small></span>
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a></li>
+            <li><a class="store-card" href="https://play.google.com/store/apps/developer?id=AVG+Web" target="_blank" rel="noopener">
+              <i class="fas fa-ticket-alt" aria-hidden="true"></i>
+              <span><strong>Family Pass</strong><small>Ver perfil en Google Play</small></span>
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a></li>
+            <li><a class="store-card" href="https://play.google.com/store/apps/details?id=com.srbangbang.cp" target="_blank" rel="noopener">
+              <i class="fas fa-newspaper" aria-hidden="true"></i>
+              <span><strong>Ciudad Plural</strong><small>Ver en Google Play</small></span>
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a></li>
+            <li><a class="store-card" href="https://play.google.com/store/apps/details?id=com.srbangbang.gruposexenio" target="_blank" rel="noopener">
+              <i class="fas fa-newspaper" aria-hidden="true"></i>
+              <span><strong>Grupo Sexenio</strong><small>Ver en Google Play</small></span>
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a></li>
+            <li><a class="store-card" href="https://play.google.com/store/apps/details?id=com.srbangbang.trecenot" target="_blank" rel="noopener">
+              <i class="fas fa-newspaper" aria-hidden="true"></i>
+              <span><strong>13 noticias</strong><small>Ver en Google Play</small></span>
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a></li>
+            <li><a class="store-card" href="https://play.google.com/store/apps/developer?id=AVG+Web" target="_blank" rel="noopener">
+              <i class="fas fa-lock" aria-hidden="true"></i>
+              <span><strong>Safevault</strong><small>Ver perfil en Google Play</small></span>
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a></li>
+            <li><a class="store-card" href="https://play.google.com/store/apps/details?id=com.avilchis.submanager" target="_blank" rel="noopener">
+              <i class="fas fa-calendar-check" aria-hidden="true"></i>
+              <span><strong>SubManager</strong><small>Ver en Google Play</small></span>
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a></li>
+          </ul>
+          <div class="app-actions"><a class="os-button primary" href="https://play.google.com/store/apps/developer?id=AVG+Web" target="_blank" rel="noopener"><i class="fab fa-google-play" aria-hidden="true"></i> Ver perfil de AVG Web</a></div>
+        </div><span class="window-resizer" aria-hidden="true"></span>
+      </article>
+
+      <article class="os-window" id="window-cv" data-app="cv" data-title="AlejandroCV.pdf" data-icon="fas fa-file-pdf" aria-hidden="true" style="--x:24vw;--y:6vh;--w:min(900px,80vw);--h:min(720px,82vh);">
+        <header class="window-titlebar" data-drag-handle><div class="window-title"><i class="fas fa-file-pdf"></i><span>AlejandroCV.pdf</span></div><div class="window-controls"><button type="button" data-window-action="minimize" aria-label="Minimizar"><i class="fas fa-minus"></i></button><button type="button" data-window-action="maximize" aria-label="Maximizar"><i class="far fa-square"></i></button><button type="button" class="close" data-window-action="close" aria-label="Cerrar"><i class="fas fa-times"></i></button></div></header>
+        <div class="pdf-toolbar">
+          <div class="pdf-view-switch" role="group" aria-label="Modo de visualización del CV">
+            <button class="pdf-mode-button is-active" type="button" data-pdf-mode="preview" aria-pressed="true"><i class="fas fa-file-image"></i><span>Vista CV</span></button>
+            <button class="pdf-mode-button" type="button" data-pdf-mode="native" aria-pressed="false"><i class="fas fa-file-pdf"></i><span>Vista PDF</span></button>
+          </div>
+          <div class="pdf-toolbar-actions">
+            <a data-cv-open href="downloads/AlejandroCV.pdf" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> <span>Abrir PDF</span></a>
+            <a data-cv-download href="downloads/AlejandroCV.pdf" download="AlejandroCV.pdf"><i class="fas fa-download"></i> <span>Descargar</span></a>
+          </div>
+        </div>
+        <div class="cv-language-bar">
+          <label for="cvLanguage">Idioma del CV</label>
+          <select id="cvLanguage" class="notranslate" translate="no">
+            <option value="es" lang="es">Español</option>
+            <option value="en" lang="en">English</option>
+            <option value="pt" lang="pt">Português</option>
+            <option value="zh-CN" lang="zh-CN">简体中文</option>
+            <option value="tl" lang="tl">Filipino</option>
+            <option value="ko" lang="ko">한국어</option>
+            <option value="ja" lang="ja">日本語</option>
+          </select>
+        </div>
+        <div class="window-body pdf-app" data-pdf-viewer>
+          <div class="pdf-panel pdf-preview is-active" data-pdf-panel="preview" aria-hidden="false">
+            <div class="pdf-preview-note"><i class="fas fa-check-circle"></i><span>Vista compatible con computadora, tablet y móvil. En celular toca una página para ampliarla.</span></div>
+            <figure class="pdf-page">
+              <button class="pdf-page-zoom" type="button" data-cv-page="downloads/cv-preview/page-1.webp" aria-label="Ampliar página 1 del currículum">
+                <img src="downloads/cv-preview/page-1.webp" alt="Currículum de Alejandro Vilchis Gil, página 1" loading="eager" decoding="async">
+                <span class="pdf-page-zoom-hint"><i class="fas fa-search-plus"></i> Ampliar</span>
+              </button>
+              <figcaption>Página 1 de 2</figcaption>
+            </figure>
+            <figure class="pdf-page">
+              <button class="pdf-page-zoom" type="button" data-cv-page="downloads/cv-preview/page-2.webp" aria-label="Ampliar página 2 del currículum">
+                <img src="downloads/cv-preview/page-2.webp" alt="Currículum de Alejandro Vilchis Gil, página 2" loading="lazy" decoding="async">
+                <span class="pdf-page-zoom-hint"><i class="fas fa-search-plus"></i> Ampliar</span>
+              </button>
+              <figcaption>Página 2 de 2</figcaption>
+            </figure>
+          </div>
+          <div class="pdf-panel pdf-native" data-pdf-panel="native" aria-hidden="true">
+            <div class="pdf-native-message"><i class="fas fa-info-circle"></i><span>Esta vista utiliza el lector PDF de tu navegador. En algunos celulares el PDF no se puede incrustar; en ese caso usa <strong>Vista CV</strong> o <strong>Abrir PDF</strong>.</span></div>
+            <iframe data-pdf-src="downloads/AlejandroCV.pdf#view=FitH&toolbar=1&navpanes=0" title="AlejandroCV.pdf" loading="lazy"></iframe>
+          </div>
+          <div class="cv-mobile-lightbox" id="cvMobileLightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Vista ampliada del currículum">
+            <div class="cv-mobile-lightbox-bar">
+              <strong id="cvMobilePageLabel">Currículum</strong>
+              <div>
+                <button type="button" data-cv-zoom="out" aria-label="Alejar"><i class="fas fa-search-minus"></i></button>
+                <button type="button" data-cv-zoom="in" aria-label="Acercar"><i class="fas fa-search-plus"></i></button>
+                <button type="button" data-cv-close aria-label="Cerrar vista ampliada"><i class="fas fa-times"></i></button>
+              </div>
+            </div>
+            <div class="cv-mobile-lightbox-stage" id="cvMobileStage">
+              <img id="cvMobileImage" src="" alt="Página ampliada del currículum">
+            </div>
+          </div>
+        </div><span class="window-resizer" aria-hidden="true"></span>
+      </article>
+
+      <article class="os-window" id="window-contact" data-app="contact" data-title="Contacto" data-icon="fab fa-whatsapp" aria-hidden="true" style="--x:27vw;--y:12vh;--w:min(760px,78vw);--h:min(590px,72vh);">
+        <header class="window-titlebar" data-drag-handle><div class="window-title"><i class="fab fa-whatsapp"></i><span>Contacto</span></div><div class="window-controls"><button type="button" data-window-action="minimize" aria-label="Minimizar"><i class="fas fa-minus"></i></button><button type="button" data-window-action="maximize" aria-label="Maximizar"><i class="far fa-square"></i></button><button type="button" class="close" data-window-action="close" aria-label="Cerrar"><i class="fas fa-times"></i></button></div></header>
+        <div class="window-body contact-app"><div class="contact-layout"><div class="contact-intro"><span class="status-pill"><i></i> Disponible</span><p class="app-eyebrow">Contacto</p><h2>¿Tienes un proyecto digital?</h2><p>Cuéntame qué necesitas. Puedo ayudarte con desarrollo web, mantenimiento, optimización y operación técnica.</p><button type="button" class="os-button" data-open-app="cv"><i class="fas fa-file-alt"></i> Consultar CV</button></div>
+          <div class="contact-action"><a class="os-button whatsapp-button" href="https://wa.me/525524006138?text=Hola%2C%20Alejandro.%20Vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20platicar%20contigo%20sobre%20un%20proyecto." target="_blank" rel="noopener"><i class="fab fa-whatsapp" aria-hidden="true"></i> Escríbeme por WhatsApp</a></div></div></div><span class="window-resizer" aria-hidden="true"></span>
+      </article>
+
+      <article class="os-window" id="window-terminal" data-app="terminal" data-title="Terminal" data-icon="fas fa-terminal" aria-hidden="true" style="--x:29vw;--y:17vh;--w:min(700px,72vw);--h:min(440px,58vh);">
+        <header class="window-titlebar" data-drag-handle><div class="window-title"><i class="fas fa-terminal"></i><span>AVG Terminal</span></div><div class="window-controls"><button type="button" data-window-action="minimize" aria-label="Minimizar"><i class="fas fa-minus"></i></button><button type="button" data-window-action="maximize" aria-label="Maximizar"><i class="far fa-square"></i></button><button type="button" class="close" data-window-action="close" aria-label="Cerrar"><i class="fas fa-times"></i></button></div></header>
+        <div class="window-body terminal-app" id="terminalApp"><div class="terminal-output" id="terminalOutput"><p><span class="term-accent">AVG Portfolio OS</span> [Version 2026.08]</p><p>Escribe <strong>help</strong> para ver los comandos disponibles.</p></div><form class="terminal-form" id="terminalForm"><span>C:\Alejandro\Portfolio&gt;</span><input id="terminalInput" autocomplete="off" spellcheck="false" aria-label="Comando de terminal"></form></div><span class="window-resizer" aria-hidden="true"></span>
+      </article>
+
+      <article class="os-window" id="window-settings" data-app="settings" data-title="Configuración" data-icon="fas fa-cog" aria-hidden="true" style="--x:33vw;--y:15vh;--w:min(660px,72vw);--h:min(500px,66vh);">
+        <header class="window-titlebar" data-drag-handle><div class="window-title"><i class="fas fa-cog"></i><span>Configuración</span></div><div class="window-controls"><button type="button" data-window-action="minimize" aria-label="Minimizar"><i class="fas fa-minus"></i></button><button type="button" data-window-action="maximize" aria-label="Maximizar"><i class="far fa-square"></i></button><button type="button" class="close" data-window-action="close" aria-label="Cerrar"><i class="fas fa-times"></i></button></div></header>
+        <div class="window-body settings-app"><div class="app-heading"><p class="app-eyebrow">Personalización</p><h2>Haz tuyo el escritorio</h2></div><section><h3>Fondo</h3><div class="wallpaper-options"><button type="button" data-wallpaper="aurora" class="wallpaper-swatch aurora active" aria-label="Fondo Aurora"></button><button type="button" data-wallpaper="midnight" class="wallpaper-swatch midnight" aria-label="Fondo Midnight"></button><button type="button" data-wallpaper="mesh" class="wallpaper-swatch mesh" aria-label="Fondo Mesh"></button></div></section><section><h3>Comportamiento</h3><label class="setting-row"><span><strong>Animación de inicio</strong><small>Mostrar AVG OS al volver a entrar.</small></span><input type="checkbox" id="bootSetting" checked></label><button type="button" class="os-button" id="resetDesktop"><i class="fas fa-undo"></i> Restablecer escritorio</button></section></div><span class="window-resizer" aria-hidden="true"></span>
+      </article>
+    </section>
+
+    <div class="certificate-lightbox" id="certificateLightbox" aria-hidden="true" role="dialog" aria-modal="true"><button type="button" class="cert-backdrop" data-cert-close aria-label="Cerrar"></button><div class="cert-viewer"><button type="button" class="cert-close" data-cert-close aria-label="Cerrar"><i class="fas fa-times"></i></button><img id="certificateImage" src="" alt=""><p id="certificateCaption"></p></div></div>
+
+    <section class="start-menu" id="startMenu" aria-hidden="true" aria-label="Menú Inicio">
+      <div class="start-head"><strong>Fijado</strong><span>AVG OS</span></div>
+      <div class="start-apps" id="startApps">
+        <button type="button" data-open-app="about"><span class="app-icon app-icon-profile"><img src="img/optimized/perfil-alejandro-light.webp" alt=""></span><span>Sobre mí</span></button>
+        <button type="button" data-open-app="experience"><span class="app-icon"><i class="fas fa-briefcase"></i></span><span>Experiencia</span></button>
+        <button type="button" data-open-app="projects"><span class="app-icon"><i class="fas fa-folder-open"></i></span><span>Proyectos</span></button>
+        <button type="button" data-open-app="skills"><span class="app-icon"><i class="fas fa-code"></i></span><span>Habilidades</span></button>
+        <button type="button" data-open-app="certificates"><span class="app-icon"><i class="fas fa-award"></i></span><span>Certificaciones</span></button>
+        <button type="button" data-open-app="apps"><span class="app-icon"><i class="fab fa-google-play"></i></span><span>Apps</span></button>
+        <button type="button" data-open-app="cv"><span class="app-icon app-icon-pdf"><i class="fas fa-file-pdf"></i></span><span>CV</span></button>
+        <button type="button" data-open-app="contact"><span class="app-icon"><i class="fab fa-whatsapp"></i></span><span>Contacto</span></button>
+        <button type="button" data-open-app="terminal"><span class="app-icon"><i class="fas fa-terminal"></i></span><span>Terminal</span></button>
+        <button type="button" data-open-app="settings"><span class="app-icon"><i class="fas fa-cog"></i></span><span>Configuración</span></button>
+      </div>
+      <div class="start-recommended"><strong>Recomendado</strong><button type="button" data-open-app="projects"><i class="fas fa-folder-open"></i><span><b>Proyectos recientes</b><small>Explora 14 trabajos seleccionados</small></span></button><button type="button" data-open-app="cv"><i class="fas fa-file-pdf"></i><span><b>AlejandroCV.pdf</b><small>Currículum profesional</small></span></button></div>
+      <div class="start-profile"><div><img src="img/optimized/perfil-alejandro-light.webp" alt=""><span><strong>Alejandro Vilchis Gil</strong><small>Licenciado en TI</small></span></div><button type="button" data-open-app="settings" aria-label="Configuración"><i class="fas fa-cog"></i></button></div>
+    </section>
+
+    <aside class="notification-panel" id="notificationPanel" aria-hidden="true"><div class="notification-head"><strong>Centro de actividades</strong><button type="button" id="clearNotifications">Borrar</button></div><article><i class="fas fa-circle-check"></i><div><strong>Portfolio OS listo</strong><p>Puedes mover, minimizar, maximizar y abrir varias ventanas al mismo tiempo.</p><time>Ahora</time></div></article><article><i class="fas fa-briefcase"></i><div><strong>Disponible para proyectos</strong><p>Abre Contacto para iniciar una conversación.</p><time>Portafolio</time></div></article></aside>
+
+    <div class="taskbar" id="taskbar" role="navigation" aria-label="Barra de tareas">
+      <div class="taskbar-center">
+        <button class="taskbar-button start-button" id="startButton" type="button" aria-label="Inicio" aria-expanded="false"><img src="img/logo-avg.webp" alt="" decoding="async"></button>
+        <button class="taskbar-button" type="button" data-open-app="projects" data-static-task="projects" aria-label="Proyectos"><i class="fas fa-folder-open"></i></button>
+        <button class="taskbar-button" type="button" data-open-app="terminal" data-static-task="terminal" aria-label="Terminal"><i class="fas fa-terminal"></i></button>
+        <button class="taskbar-button" type="button" data-open-app="cv" data-static-task="cv" aria-label="CV"><i class="fas fa-file-pdf"></i></button>
+        <div class="running-apps" id="runningApps" aria-label="Aplicaciones abiertas"></div>
+      </div>
+      <div class="taskbar-tray"><button type="button" id="notificationButton" aria-label="Notificaciones"><i class="far fa-bell"></i><span class="notification-dot"></span></button><button type="button" class="tray-clock" id="trayClock" aria-label="Fecha y hora"><strong id="clockTime">--:--</strong><span id="clockDate">--/--/----</span></button></div>
+    </div>
+
+    <div class="desktop-context" id="desktopContext" aria-hidden="true"><button type="button" data-open-app="about"><i class="fas fa-user"></i> Sobre mí</button><button type="button" data-open-app="projects"><i class="fas fa-folder-open"></i> Abrir proyectos</button><div></div><button type="button" id="contextRefresh"><i class="fas fa-rotate"></i> Actualizar</button><button type="button" data-open-app="settings"><i class="fas fa-cog"></i> Personalizar</button></div>
+  </main>
+
+  <noscript><div class="noscript-message"><h1>Alejandro Vilchis Gil</h1><p>Este portafolio utiliza JavaScript para simular un escritorio interactivo. Puedes consultar directamente el <a href="downloads/AlejandroCV.pdf">CV</a>, <a href="https://play.google.com/store/apps/developer?id=AVG+Web">apps en Google Play</a> y el <a href="https://wa.me/525524006138?text=Hola%2C%20Alejandro.%20Vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20platicar%20contigo%20sobre%20un%20proyecto.">contacto por WhatsApp</a>.</p></div></noscript>
+
+  <!-- Traductor flotante: conserva los idiomas del sitio original. -->
+  <div id="google_translate_element" class="google-translate-host" aria-hidden="true"></div>
+  <div class="language-switcher notranslate" id="languageSwitcher" translate="no">
+    <div class="language-menu" id="languageMenu" role="menu" aria-label="Seleccionar idioma" aria-hidden="true">
+      <button class="language-option" type="button" role="menuitem" data-lang="es" data-short="ES"><span class="language-code">ES</span><span>Español</span><i class="fas fa-check" aria-hidden="true"></i></button>
+      <button class="language-option" type="button" role="menuitem" data-lang="en" data-short="EN"><span class="language-code">EN</span><span>Inglés</span><i class="fas fa-check" aria-hidden="true"></i></button>
+      <button class="language-option" type="button" role="menuitem" data-lang="pt" data-short="PT"><span class="language-code">PT</span><span>Portugués</span><i class="fas fa-check" aria-hidden="true"></i></button>
+      <button class="language-option" type="button" role="menuitem" data-lang="zh-CN" data-short="中文"><span class="language-code">中</span><span>Chino</span><i class="fas fa-check" aria-hidden="true"></i></button>
+      <button class="language-option" type="button" role="menuitem" data-lang="tl" data-short="FIL"><span class="language-code">PH</span><span>Filipino</span><i class="fas fa-check" aria-hidden="true"></i></button>
+      <button class="language-option" type="button" role="menuitem" data-lang="ko" data-short="KO"><span class="language-code">한</span><span>Coreano</span><i class="fas fa-check" aria-hidden="true"></i></button>
+      <button class="language-option" type="button" role="menuitem" data-lang="ja" data-short="JA"><span class="language-code">日</span><span>Japonés</span><i class="fas fa-check" aria-hidden="true"></i></button>
+    </div>
+    <button class="language-toggle" id="languageToggle" type="button" aria-label="Cambiar idioma" aria-controls="languageMenu" aria-expanded="false">
+      <i class="fas fa-language" aria-hidden="true"></i>
+      <span class="language-toggle-label" id="languageCurrent">ES</span>
+    </button>
+  </div>
+
+
+  <script src="portfolio-os.js?v=cv-language-3"></script>
+</body>
+</html>
