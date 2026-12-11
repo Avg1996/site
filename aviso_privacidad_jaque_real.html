@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+  <meta name="google-site-verification" content="QkjKm0THFFetBg-m1eyITZpCEjzDno3v3JYXbezaBW8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b1019">
+    
+    <title>Aviso de privacidad | Jaque Real</title>
+    <style>
+        :root {
+            --bg: #0b1019;
+            --panel: #111a28;
+            --panel-2: #172235;
+            --panel-3: #1d2a40;
+            --line: rgba(164,181,207,.14);
+            --text: #e9eef7;
+            --muted: #9aa8bc;
+            --soft: #6f7f96;
+            --gold: #c6a56a;
+            --gold-2: #e0c48e;
+            --blue: #75a9e8;
+            --radius: 13px;
+            --shadow: 0 22px 70px rgba(0,0,0,.28);
+        }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 26px; }
+        body {
+            margin: 0;
+            color: var(--text);
+            background:
+                radial-gradient(ellipse at 15% -10%, rgba(69,105,155,.16), transparent 36%),
+                radial-gradient(ellipse at 95% 25%, rgba(198,165,106,.08), transparent 28%),
+                var(--bg);
+            font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        a { color: inherit; }
+        .topbar {
+            position: relative;
+            z-index: 5;
+            background: rgba(10,16,26,.9);
+            border-bottom: 1px solid var(--line);
+            backdrop-filter: blur(16px);
+        }
+        .topbar-inner {
+            width: min(1240px, calc(100% - 48px));
+            min-height: 70px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 18px;
+        }
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 11px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: .04em;
+        }
+        .brand-mark {
+            width: 37px; height: 37px;
+            display: grid; place-items: center;
+            border: 1px solid rgba(198,165,106,.45);
+            border-radius: 10px;
+            background: linear-gradient(145deg, rgba(198,165,106,.15), rgba(198,165,106,.025));
+            color: var(--gold-2);
+            font-family: Georgia, serif;
+            font-size: 21px;
+        }
+        .brand small {
+            display: block;
+            margin-top: 1px;
+            color: #8291a7;
+            font-size: 9px;
+            font-weight: 650;
+            letter-spacing: .16em;
+            text-transform: uppercase;
+        }
+        .top-link {
+            color: #aebbd0;
+            text-decoration: none;
+            font-size: 12px;
+            transition: color .2s ease;
+        }
+        .top-link:hover { color: var(--gold-2); }
+        .hero {
+            position: relative;
+            overflow: hidden;
+            border-bottom: 1px solid var(--line);
+            background:
+                linear-gradient(115deg, rgba(21,33,51,.98), rgba(13,21,34,.97)),
+                var(--panel);
+        }
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            opacity: .2;
+            background-image: linear-gradient(rgba(161,181,211,.12) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(161,181,211,.12) 1px, transparent 1px);
+            background-size: 42px 42px;
+            mask-image: linear-gradient(90deg, black, transparent 82%);
+            pointer-events: none;
+        }
+        .hero::after {
+            content: "♞";
+            position: absolute;
+            right: max(5vw, calc((100vw - 1240px)/2));
+            top: -42px;
+            color: rgba(198,165,106,.075);
+            font-family: Georgia, serif;
+            font-size: clamp(190px, 27vw, 330px);
+            line-height: 1;
+            pointer-events: none;
+        }
+        .hero-inner {
+            position: relative; z-index: 1;
+            width: min(1240px, calc(100% - 48px));
+            margin: auto;
+            padding: 67px 0 76px;
+        }
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            color: var(--gold-2);
+            font-size: 10px;
+            font-weight: 750;
+            letter-spacing: .2em;
+            text-transform: uppercase;
+        }
+        .eyebrow::before {
+            content: "";
+            width: 22px; height: 1px;
+            background: var(--gold);
+        }
+        h1 {
+            max-width: 720px;
+            margin: 17px 0 13px;
+            font-size: clamp(39px, 5.7vw, 64px);
+            font-weight: 680;
+            letter-spacing: -.055em;
+            line-height: 1.04;
+        }
+        .hero p {
+            max-width: 620px;
+            margin: 0;
+            color: #aab7ca;
+            font-size: 15px;
+        }
+        .hero-meta {
+            display: flex; flex-wrap: wrap; gap: 9px;
+            margin-top: 27px;
+        }
+        .hero-meta span {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 7px 10px;
+            border: 1px solid rgba(164,181,207,.14);
+            border-radius: 7px;
+            background: rgba(255,255,255,.035);
+            color: #b9c5d6;
+            font-size: 10px;
+        }
+        .hero-meta b { color: var(--gold-2); font-weight: 700; }
+        .layout {
+            width: min(1240px, calc(100% - 48px));
+            margin: 28px auto 70px;
+            position: relative;
+            display: grid;
+            grid-template-columns: 265px minmax(0,1fr);
+            gap: 20px;
+            align-items: start;
+        }
+        .sidebar, .content {
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            background: linear-gradient(155deg, rgba(20,31,48,.97), rgba(15,24,38,.98));
+            box-shadow: var(--shadow);
+        }
+        .sidebar {
+            position: sticky; top: 20px;
+            padding: 19px 15px;
+        }
+        .sidebar-label {
+            margin: 0 9px 12px;
+            color: #72839c;
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: .18em;
+            text-transform: uppercase;
+        }
+        .toc { display: grid; gap: 3px; }
+        .toc a {
+            display: flex; align-items: baseline; gap: 11px;
+            padding: 8px 9px;
+            border: 1px solid transparent;
+            border-radius: 7px;
+            color: #a5b2c5;
+            font-size: 11px;
+            line-height: 1.45;
+            text-decoration: none;
+            transition: .18s ease;
+        }
+        .toc a span {
+            color: var(--gold);
+            font-size: 9px;
+            font-weight: 800;
+            font-variant-numeric: tabular-nums;
+        }
+        .toc a:hover {
+            border-color: rgba(198,165,106,.16);
+            background: rgba(198,165,106,.07);
+            color: #f1f4f9;
+        }
+        .content { min-width: 0; padding: clamp(23px, 4vw, 45px); }
+        .intro {
+            padding-bottom: 24px;
+            margin-bottom: 4px;
+            border-bottom: 1px solid var(--line);
+        }
+        .intro-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 5px 9px;
+            border: 1px solid rgba(198,165,106,.22);
+            border-radius: 5px;
+            background: rgba(198,165,106,.07);
+            color: var(--gold-2);
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+        }
+        .intro h2 {
+            margin: 14px 0 7px;
+            font-size: 23px;
+            font-weight: 650;
+            letter-spacing: -.035em;
+        }
+        .intro p { margin: 0; color: var(--muted); font-size: 12px; }
+        .section {
+            padding: 25px 0 22px;
+            border-bottom: 1px solid var(--line);
+            scroll-margin-top: 20px;
+        }
+        .section:last-of-type { border-bottom: 0; }
+        .section-heading {
+            display: flex; align-items: baseline; gap: 12px;
+            margin-bottom: 12px;
+        }
+        .section-number {
+            color: var(--gold);
+            font-size: 10px;
+            font-weight: 850;
+            letter-spacing: .1em;
+        }
+        h2.section-title {
+            margin: 0;
+            color: #edf2fa;
+            font-size: clamp(18px, 2.2vw, 21px);
+            font-weight: 650;
+            letter-spacing: -.035em;
+            line-height: 1.3;
+        }
+        .section-body { color: #aab6c8; font-size: 12.5px; }
+        .section-body p { margin: 9px 0; }
+        .section-body p:first-child { margin-top: 0; }
+        .section-body p:last-child { margin-bottom: 0; }
+        .section-body strong { color: #e1e8f2; font-weight: 700; }
+        .section-body h3 {
+            margin: 19px 0 7px;
+            color: #e4ebf5;
+            font-size: 12px;
+            font-weight: 750;
+        }
+        .section-body ul { padding-left: 19px; margin: 9px 0; }
+        .section-body li { padding-left: 4px; margin: 6px 0; }
+        .section-body li::marker { color: var(--gold); }
+        .contact-card {
+            margin-top: 24px;
+            padding: 22px;
+            border: 1px solid rgba(198,165,106,.2);
+            border-radius: 10px;
+            background: linear-gradient(135deg, rgba(198,165,106,.09), rgba(28,42,62,.55));
+        }
+        .contact-card h2 {
+            margin: 0 0 7px;
+            color: #f0f3f8;
+            font-size: 21px;
+            font-weight: 650;
+            letter-spacing: -.03em;
+        }
+        .contact-card p { margin: 5px 0; color: #aab6c8; font-size: 12px; }
+        .contact-card strong { color: #e5ebf4; }
+        .contact-card a { color: var(--gold-2); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+        .notice {
+            margin-top: 14px;
+            padding: 11px 13px;
+            border-left: 2px solid var(--gold);
+            border-radius: 0 6px 6px 0;
+            background: rgba(198,165,106,.08);
+            color: #d5bd91;
+            font-size: 11px;
+        }
+        footer {
+            padding: 23px 22px 30px;
+            border-top: 1px solid var(--line);
+            color: #687991;
+            text-align: center;
+            font-size: 10px;
+        }
+        footer strong { color: #aebbd0; font-weight: 750; }
+        @media (max-width: 820px) {
+            .layout { grid-template-columns: 1fr; }
+            .sidebar { position: static; padding: 16px; }
+            .toc { grid-template-columns: repeat(2, minmax(0,1fr)); }
+            .hero-inner { padding: 55px 0 62px; }
+        }
+        @media (max-width: 520px) {
+            .topbar-inner, .hero-inner, .layout { width: min(100% - 30px, 1240px); }
+            .topbar-inner { min-height: 63px; }
+            .top-link { font-size: 10px; }
+            .hero-inner { padding: 45px 0 51px; }
+            .hero p { font-size: 13px; }
+            .hero-meta { gap: 6px; }
+            .hero-meta span { font-size: 9px; }
+            .toc { grid-template-columns: 1fr; }
+            .content { padding: 21px 17px; }
+            .section { padding: 22px 0 19px; }
+            .contact-card { padding: 18px; }
+        }
+        @media print {
+            body { background: #fff; color: #111; }
+            .topbar, .sidebar, footer { display: none; }
+            .hero { background: #fff; color: #111; border: 0; }
+            .hero-inner { padding: 20px 0; }
+            .hero p, .hero-meta span { color: #444; }
+            .hero::before, .hero::after { display: none; }
+            .layout { display: block; margin: 0 auto; width: 100%; }
+            .content { border: 0; box-shadow: none; padding: 0; background: #fff; }
+            .section { break-inside: avoid; }
+            .section-body, .section-body p, .section-body li { color: #333; }
+            .section-title, .section-body strong { color: #111; }
+        }
+    </style>
+<link rel="canonical" href="https://avg1996.github.io/site/aviso_privacidad_jaque_real.html">
+<meta name="description" content="Aviso de privacidad de Jaque Real. Información sobre el tratamiento y protección de datos personales.">
+<meta property="og:url" content="https://avg1996.github.io/site/aviso_privacidad_jaque_real.html">
+<meta property="og:locale" content="es_MX">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aviso de privacidad | Jaque Real">
+<meta property="og:description" content="Aviso de privacidad de Jaque Real. Información sobre el tratamiento y protección de datos personales.">
+<meta property="og:image" content="https://avg1996.github.io/site/img/logo-avg.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Aviso de privacidad | Jaque Real">
+<meta name="twitter:description" content="Aviso de privacidad de Jaque Real. Información sobre el tratamiento y protección de datos personales.">
+<meta name="twitter:image" content="https://avg1996.github.io/site/img/logo-avg.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Aviso de privacidad | Jaque Real", "url": "https://avg1996.github.io/site/aviso_privacidad_jaque_real.html", "inLanguage": "es"}</script>
+</head>
+<body>
+<header class="topbar">
+    <div class="topbar-inner">
+        <a class="brand" href="#inicio" aria-label="Jaque Real, inicio">
+            <span class="brand-mark">♞</span>
+            <span>JAQUE REAL<small>Desarrollado por AVG Web</small></span>
+        </a>
+        <a class="top-link" href="#contacto">Contacto de privacidad ↗</a>
+    </div>
+</header>
+
+<section class="hero" id="inicio">
+    <div class="hero-inner">
+        <div class="eyebrow">Transparencia y confianza</div>
+        <h1>Aviso de<br>privacidad</h1>
+        <p>Conoce cómo se recopila, utiliza y protege la información personal cuando utilizas Jaque Real.</p>
+        <div class="hero-meta">
+            <span><b>Aplicación</b> Jaque Real</span>
+            <span><b>Desarrollador</b> AVG Web</span>
+            <span><b>Actualizado</b> 2 de noviembre de 2026</span>
+        </div>
+    </div>
+</section>
+
+<main class="layout">
+    <aside class="sidebar" aria-label="Índice del aviso">
+        <p class="sidebar-label">En este documento</p>
+        <nav class="toc">
+            
+                <a href="#responsable">
+                    <span>01</span>
+                    Responsable del tratamiento
+                </a>
+            
+                <a href="#datos">
+                    <span>02</span>
+                    Datos personales que podemos tratar
+                </a>
+            
+                <a href="#finalidades">
+                    <span>03</span>
+                    ¿Para qué utilizamos tus datos?
+                </a>
+            
+                <a href="#permisos">
+                    <span>04</span>
+                    Permisos del dispositivo
+                </a>
+            
+                <a href="#tecnologias">
+                    <span>05</span>
+                    Cookies y tecnologías similares
+                </a>
+            
+                <a href="#transferencias">
+                    <span>06</span>
+                    Proveedores y transferencias
+                </a>
+            
+                <a href="#seguridad">
+                    <span>07</span>
+                    Seguridad y conservación
+                </a>
+            
+                <a href="#arco">
+                    <span>08</span>
+                    Derechos de acceso, rectificación, cancelación y oposición
+                </a>
+            
+                <a href="#revocacion">
+                    <span>09</span>
+                    Revocación del consentimiento y limitación de uso
+                </a>
+            
+                <a href="#eliminacion">
+                    <span>10</span>
+                    Eliminación de cuenta y datos
+                </a>
+            
+                <a href="#menores">
+                    <span>11</span>
+                    Privacidad de niñas, niños y adolescentes
+                </a>
+            
+                <a href="#cambios">
+                    <span>12</span>
+                    Cambios a este aviso
+                </a>
+            
+            <a href="#contacto"><span>13</span>Contacto</a>
+        </nav>
+    </aside>
+
+    <article class="content">
+        <div class="intro">
+            <span class="intro-tag">Jaque Real · AVG Web</span>
+            <h2>Tu información merece claridad.</h2>
+            <p>Este aviso explica las prácticas de privacidad aplicables al uso de la aplicación. Léelo para conocer tus opciones y los medios para ejercer tus derechos.</p>
+        </div>
+
+        
+            <section class="section" id="responsable">
+                <div class="section-heading">
+                    <span class="section-number">01</span>
+                    <h2 class="section-title">Responsable del tratamiento</h2>
+                </div>
+                <div class="section-body">
+                    <p><strong>AVG Web</strong>, desarrollador de Jaque Real, es el responsable del tratamiento de los datos personales recabados a través de la aplicación, en los términos de la legislación aplicable.</p>
+        <p>Los datos de contacto y domicilio para asuntos de privacidad se indican al final de este documento. Si AVG Web opera mediante una persona física o moral distinta, deberá identificarse aquí su denominación o nombre legal completo.</p>
+                </div>
+            </section>
+        
+            <section class="section" id="datos">
+                <div class="section-heading">
+                    <span class="section-number">02</span>
+                    <h2 class="section-title">Datos personales que podemos tratar</h2>
+                </div>
+                <div class="section-body">
+                    <p>Dependiendo de las funciones que utilices y de la configuración de Jaque Real, la aplicación podrá tratar las siguientes categorías de información:</p>
+        <ul>
+            <li><strong>Identificación y perfil:</strong> nombre o alias, nombre de usuario y fotografía de perfil, si decides proporcionarlos.</li>
+            <li><strong>Contacto:</strong> correo electrónico u otros datos de contacto que proporciones.</li>
+            <li><strong>Cuenta:</strong> datos necesarios para crear, autenticar y administrar tu cuenta. Las contraseñas, cuando existan, deben almacenarse mediante mecanismos seguros de protección.</li>
+            <li><strong>Actividad de juego:</strong> partidas, movimientos, resultados, puntuaciones, estadísticas, clasificación y progreso.</li>
+            <li><strong>Información técnica:</strong> tipo de dispositivo, sistema operativo, versión de la aplicación, registros de errores, dirección IP e identificadores técnicos, cuando sean generados por los servicios utilizados.</li>
+            <li><strong>Preferencias:</strong> idioma, ajustes y opciones de experiencia dentro de la aplicación.</li>
+        </ul>
+        <p>Jaque Real no debe recopilar categorías de datos que no sean necesarias para sus funciones. Si alguna categoría no se utiliza en la versión publicada, deberá eliminarse de este listado.</p>
+                </div>
+            </section>
+        
+            <section class="section" id="finalidades">
+                <div class="section-heading">
+                    <span class="section-number">03</span>
+                    <h2 class="section-title">¿Para qué utilizamos tus datos?</h2>
+                </div>
+                <div class="section-body">
+                    <h3>Finalidades necesarias</h3>
+        <ul>
+            <li>Crear, autenticar y administrar tu cuenta, cuando la aplicación incluya registro.</li>
+            <li>Permitir el funcionamiento de las partidas y demás funciones de Jaque Real.</li>
+            <li>Guardar y mostrar resultados, puntuaciones, estadísticas y progreso.</li>
+            <li>Atender solicitudes de soporte y resolver problemas técnicos.</li>
+            <li>Proteger la aplicación, detectar usos indebidos y mantener la integridad del servicio.</li>
+        </ul>
+        <h3>Finalidades opcionales</h3>
+        <ul>
+            <li>Analizar el uso general de la aplicación para mejorar su diseño y funcionamiento.</li>
+            <li>Enviar noticias, novedades o comunicaciones promocionales, cuando exista una base válida para hacerlo.</li>
+        </ul>
+        <p>Puedes solicitar que tus datos no se utilicen para finalidades opcionales a través del contacto de privacidad indicado en este aviso.</p>
+                </div>
+            </section>
+        
+            <section class="section" id="permisos">
+                <div class="section-heading">
+                    <span class="section-number">04</span>
+                    <h2 class="section-title">Permisos del dispositivo</h2>
+                </div>
+                <div class="section-body">
+                    <p>La aplicación podrá solicitar permisos del dispositivo únicamente cuando una función lo requiera. Por ejemplo, acceso a fotografías o cámara si se habilita la selección o captura de una imagen de perfil.</p>
+        <p>Los permisos pueden administrarse desde la configuración de tu dispositivo. Denegar un permiso puede impedir el uso de la función relacionada, pero no debería afectar las funciones que no dependan de él.</p>
+        <p>Este apartado debe ajustarse a los permisos que realmente solicite la versión instalada de Jaque Real.</p>
+                </div>
+            </section>
+        
+            <section class="section" id="tecnologias">
+                <div class="section-heading">
+                    <span class="section-number">05</span>
+                    <h2 class="section-title">Cookies y tecnologías similares</h2>
+                </div>
+                <div class="section-body">
+                    <p>Si accedes a Jaque Real mediante un sitio web o una versión web, pueden utilizarse cookies o almacenamiento local para mantener la sesión, recordar preferencias, proteger el servicio y, en su caso, generar estadísticas.</p>
+        <p>Si se integran herramientas de analítica, publicidad o medición de terceros, deberán identificarse aquí, explicar sus finalidades y ofrecer los controles que correspondan.</p>
+                </div>
+            </section>
+        
+            <section class="section" id="transferencias">
+                <div class="section-heading">
+                    <span class="section-number">06</span>
+                    <h2 class="section-title">Proveedores y transferencias</h2>
+                </div>
+                <div class="section-body">
+                    <p>AVG Web no vende tus datos personales. Para operar Jaque Real, puede ser necesario utilizar proveedores tecnológicos que presten servicios de alojamiento, almacenamiento, autenticación, notificaciones, seguridad o soporte.</p>
+        <p>Antes de publicar este aviso, deben identificarse los proveedores que efectivamente reciben datos, el tipo de información involucrada y las condiciones aplicables a su tratamiento. Cuando una comunicación constituya una transferencia de datos personales, se realizará conforme a la legislación aplicable y, cuando sea necesario, se solicitará el consentimiento correspondiente.</p>
+        <p>También podremos comunicar información cuando exista un requerimiento legal válido o sea necesario para la defensa de derechos, de acuerdo con la normativa aplicable.</p>
+                </div>
+            </section>
+        
+            <section class="section" id="seguridad">
+                <div class="section-heading">
+                    <span class="section-number">07</span>
+                    <h2 class="section-title">Seguridad y conservación</h2>
+                </div>
+                <div class="section-body">
+                    <p>Se adoptan medidas administrativas, técnicas y organizativas razonables para proteger la información contra pérdida, alteración, acceso, uso o divulgación no autorizados.</p>
+        <p>Los datos se conservarán durante el tiempo necesario para cumplir las finalidades descritas, atender responsabilidades y cumplir obligaciones legales. Posteriormente, se eliminarán o bloquearán conforme a los procedimientos aplicables.</p>
+        <p>Ningún sistema puede garantizar seguridad absoluta. Si ocurre una vulneración que legalmente deba notificarse, se realizarán las comunicaciones que correspondan.</p>
+                </div>
+            </section>
+        
+            <section class="section" id="arco">
+                <div class="section-heading">
+                    <span class="section-number">08</span>
+                    <h2 class="section-title">Derechos de acceso, rectificación, cancelación y oposición</h2>
+                </div>
+                <div class="section-body">
+                    <p>Puedes ejercer los derechos ARCO previstos en la legislación mexicana:</p>
+        <ul>
+            <li><strong>Acceso:</strong> conocer qué datos personales tratamos.</li>
+            <li><strong>Rectificación:</strong> solicitar la corrección de datos inexactos o incompletos.</li>
+            <li><strong>Cancelación:</strong> solicitar que eliminemos tus datos cuando legalmente proceda.</li>
+            <li><strong>Oposición:</strong> oponerte a determinados tratamientos en los supuestos previstos por la ley.</li>
+        </ul>
+        <p>En tu solicitud incluye tu nombre, un medio para recibir respuesta, una descripción clara de los datos y del derecho que deseas ejercer, así como la información o documentación necesaria para acreditar tu identidad o representación.</p>
+        <p>La solicitud se atenderá dentro de los plazos y conforme al procedimiento establecidos por la legislación vigente. Si resulta necesario, podremos pedir información adicional para localizar los datos o verificar tu identidad.</p>
+                </div>
+            </section>
+        
+            <section class="section" id="revocacion">
+                <div class="section-heading">
+                    <span class="section-number">09</span>
+                    <h2 class="section-title">Revocación del consentimiento y limitación de uso</h2>
+                </div>
+                <div class="section-body">
+                    <p>Cuando el tratamiento se base en tu consentimiento, puedes revocarlo mediante el contacto indicado en este aviso. La revocación no tendrá efectos retroactivos y puede haber tratamientos que deban continuar por obligación legal o por otra base legítima aplicable.</p>
+        <p>También puedes solicitar la limitación del uso o divulgación de tus datos en los casos previstos por la normativa.</p>
+                </div>
+            </section>
+        
+            <section class="section" id="eliminacion">
+                <div class="section-heading">
+                    <span class="section-number">10</span>
+                    <h2 class="section-title">Eliminación de cuenta y datos</h2>
+                </div>
+                <div class="section-body">
+                    <p>Si Jaque Real permite crear una cuenta, podrás solicitar su eliminación y la de los datos asociados mediante el mecanismo habilitado dentro de la aplicación o escribiendo al contacto de privacidad.</p>
+        <p>La eliminación estará sujeta a las obligaciones legales de conservación y a los plazos técnicos necesarios para completar el proceso. Antes de publicar, AVG Web debe habilitar y documentar un procedimiento real para atender estas solicitudes.</p>
+                </div>
+            </section>
+        
+            <section class="section" id="menores">
+                <div class="section-heading">
+                    <span class="section-number">11</span>
+                    <h2 class="section-title">Privacidad de niñas, niños y adolescentes</h2>
+                </div>
+                <div class="section-body">
+                    <p>Jaque Real no está dirigida específicamente a menores de edad salvo que la aplicación y sus condiciones indiquen expresamente lo contrario. Cuando se traten datos de niñas, niños o adolescentes, se aplicarán las medidas y salvaguardas correspondientes a su edad y conforme a la legislación aplicable, incluida la intervención de madres, padres o tutores cuando proceda.</p>
+                </div>
+            </section>
+        
+            <section class="section" id="cambios">
+                <div class="section-heading">
+                    <span class="section-number">12</span>
+                    <h2 class="section-title">Cambios a este aviso</h2>
+                </div>
+                <div class="section-body">
+                    <p>Este aviso podrá actualizarse por cambios legales, técnicos o en las funciones de Jaque Real. La versión vigente estará disponible en esta página o dentro de la aplicación. La fecha de última actualización aparece al inicio del documento.</p>
+        <p>Cuando un cambio requiera una nueva comunicación o consentimiento, se realizará conforme a la legislación aplicable.</p>
+                </div>
+            </section>
+        
+
+        <section class="contact-card" id="contacto">
+            <h2>¿Tienes alguna pregunta?</h2>
+            <p>Para consultas sobre este aviso o para ejercer tus derechos relacionados con datos personales, contacta a:</p>
+            <p><strong>Responsable / Desarrollador:</strong> AVG Web</p>
+            <p><strong>Aplicación:</strong> Jaque Real</p>
+            
+                <p><strong>Correo:</strong> <a href="mailto:contacto@alejandrovilchisgil.online">contacto@alejandrovilchisgil.online</a></p>
+            
+            
+                <p><strong>Domicilio:</strong> CDMX</p>
+            
+            
+        </section>
+    </article>
+</main>
+
+<footer>
+    <strong>Jaque Real</strong> · Desarrollado por AVG Web · 2 de noviembre de 2026
+</footer>
+<p style="text-align:center"><a style="color:inherit" href="./">Portafolio de Alejandro Vilchis Gil</a></p>
+</body>
+</html>
